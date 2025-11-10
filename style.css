@@ -1,0 +1,36 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body{
+    display:flex;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    height: 100vh;
+    justify-content: center;
+    background-image: url(imagens/renderizacao-3d-do-planeta-terra_23-2150498436.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    align-items: center;
+}
+.container{
+    padding: 30px 40px;
+    background-color: white;
+    text-align: center;
+    width: 500px;
+    border-radius: 20px;
+}
+h1{
+    color: #333;
+    margin-bottom: 20px;
+}
+form{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.resultado{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
